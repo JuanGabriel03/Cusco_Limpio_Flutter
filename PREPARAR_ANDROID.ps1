@@ -1,33 +1,27 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
+
 $flutter = 'flutter'
 if (-not (Get-Command flutter -ErrorAction SilentlyContinue)) {
-  $options = @('C:\src\flutter\bin\flutter.bat', "$HOME\Documents\flutter\bin\flutter.bat")
-  foreach ($candidate in $options) { if (Test-Path $candidate) { $flutter = $candidate; break } }
+    foreach ($candidate in @('C:\src\flutter\bin\flutter.bat', "$HOME\Documents\flutter\bin\flutter.bat")) {
+        if (Test-Path $candidate) { $flutter = $candidate; break }
+    }
 }
-Write-Host 'Cusco Limpio: preparando Android...' -ForegroundColor Cyan
-& $flutter --version
-if ($LASTEXITCODE -ne 0) {throw 'Flutter SDK no disponible. Configura Flutter en PATH.'}
-& $flutter create --platforms=android --org com.unsaac --project-name cusco_limpio_flutter .
-if ($LASTEXITCODE -ne 0) {throw 'No se pudo completar la estructura Android.'}
-$manifest = Join-Path $PSScriptRoot 'android\app\src\main\AndroidManifest.xml'
-$xml = Get-Content $manifest -Raw
-$permissions = @'
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <uses-permission android:name="android.permission.CAMERA" />
-'@
-if ($xml -notmatch 'android.permission.ACCESS_FINE_LOCATION') {
-  $xml = $xml.Replace('<application', "$permissions`r`n    <application")
+function EjecutarFlutter([string[]]$argus) {
+    & $flutter @argus
+    if ($LASTEXITCODE -ne 0) { throw "Fallo flutter $($argus -join ' ')" }
 }
-if ($xml -notmatch 'android.permission.CAMERA') {
-  $xml = $xml.Replace('<application', '    <uses-permission android:name="android.permission.CAMERA" />' + "`r`n    <application")
-}
-$xml = $xml.Replace('android:label="cusco_limpio_flutter"', 'android:label="Cusco Limpio"')
-Set-Content $manifest $xml -Encoding UTF8
-& $flutter pub get
-if ($LASTEXITCODE -ne 0) {throw 'No se pudieron descargar las dependencias.'}
-& $flutter analyze
-if ($LASTEXITCODE -ne 0) {throw 'Flutter analyze detecto errores; revisalos antes de ejecutar.'}
-Write-Host 'Preparacion terminada. Conecta Android por USB y ejecuta flutter run.' -ForegroundColor Green
+Write-Host '[1/5] Comprobando Flutter...' -ForegroundColor Cyan
+EjecutarFlutter @('--version')
+
+Write-Host '[2/5] Verificando plataforma Android y recursos...' -ForegroundColor Cyan
+if (-not (Test-Path 'android/app/build.gradle.kts')) { throw 'Extrae todo el ZIP, incluyendo la carpeta android.' }
+if (-not (Test-Path 'assets/roads/cusco.json')) { throw 'No se encontro el catalogo de rutas.' }
+Write-Host '[3/5] Configuracion de Android incluida. Se mantienen los archivos del proyecto.' -ForegroundColor Cyan
+
+Write-Host '[4/5] Instalando dependencias Flutter...' -ForegroundColor Cyan
+EjecutarFlutter @('pub','get')
+Write-Host '[5/5] Ejecutando pruebas...' -ForegroundColor Cyan
+EjecutarFlutter @('test')
+Write-Host 'Preparacion finalizada. Para instalar en el celular ejecuta: flutter devices; flutter run --dart-define-from-file=config/local.json -d ID_DEL_DISPOSITIVO' -ForegroundColor Green
+Write-Host 'No es necesario ejecutar SQL ni restablecer contrasenas.' -ForegroundColor Yellow

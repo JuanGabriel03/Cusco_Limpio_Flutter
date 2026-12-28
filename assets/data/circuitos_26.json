@@ -1,0 +1,1666 @@
+[
+  {
+    "district": "Cusco",
+    "slug": "cusco",
+    "route_name": "Circuito · Cusco · Noroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noroeste",
+        "latitude": -13.523,
+        "longitude": -71.9858,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noroeste",
+        "latitude": -13.523,
+        "longitude": -71.9831,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noroeste",
+        "latitude": -13.523,
+        "longitude": -71.9804,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noroeste",
+        "latitude": -13.5203,
+        "longitude": -71.9804,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noroeste",
+        "latitude": -13.5203,
+        "longitude": -71.9831,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noroeste",
+        "latitude": -13.5203,
+        "longitude": -71.9858,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noroeste",
+        "latitude": -13.5176,
+        "longitude": -71.9858,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noroeste",
+        "latitude": -13.5176,
+        "longitude": -71.9831,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noroeste",
+        "latitude": -13.5176,
+        "longitude": -71.9804,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Cusco",
+    "slug": "cusco",
+    "route_name": "Circuito · Cusco · Noreste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noreste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noreste",
+        "latitude": -13.523,
+        "longitude": -71.9758,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noreste",
+        "latitude": -13.523,
+        "longitude": -71.9731,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noreste",
+        "latitude": -13.523,
+        "longitude": -71.9704,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noreste",
+        "latitude": -13.5203,
+        "longitude": -71.9704,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noreste",
+        "latitude": -13.5203,
+        "longitude": -71.9731,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noreste",
+        "latitude": -13.5203,
+        "longitude": -71.9758,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noreste",
+        "latitude": -13.5176,
+        "longitude": -71.9758,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noreste",
+        "latitude": -13.5176,
+        "longitude": -71.9731,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noreste",
+        "latitude": -13.5176,
+        "longitude": -71.9704,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Cusco",
+    "slug": "cusco",
+    "route_name": "Circuito · Cusco · Suroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Suroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Suroeste",
+        "latitude": -13.515,
+        "longitude": -71.9858,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Suroeste",
+        "latitude": -13.515,
+        "longitude": -71.9831,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Suroeste",
+        "latitude": -13.515,
+        "longitude": -71.9804,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Suroeste",
+        "latitude": -13.5123,
+        "longitude": -71.9804,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Suroeste",
+        "latitude": -13.5123,
+        "longitude": -71.9831,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Suroeste",
+        "latitude": -13.5123,
+        "longitude": -71.9858,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Suroeste",
+        "latitude": -13.5096,
+        "longitude": -71.9858,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Suroeste",
+        "latitude": -13.5096,
+        "longitude": -71.9831,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Suroeste",
+        "latitude": -13.5096,
+        "longitude": -71.9804,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Cusco",
+    "slug": "cusco",
+    "route_name": "Circuito · Cusco · Sureste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Sureste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Sureste",
+        "latitude": -13.515,
+        "longitude": -71.9758,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Sureste",
+        "latitude": -13.515,
+        "longitude": -71.9731,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Sureste",
+        "latitude": -13.515,
+        "longitude": -71.9704,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Sureste",
+        "latitude": -13.5123,
+        "longitude": -71.9704,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Sureste",
+        "latitude": -13.5123,
+        "longitude": -71.9731,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Sureste",
+        "latitude": -13.5123,
+        "longitude": -71.9758,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Sureste",
+        "latitude": -13.5096,
+        "longitude": -71.9758,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Sureste",
+        "latitude": -13.5096,
+        "longitude": -71.9731,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Sureste",
+        "latitude": -13.5096,
+        "longitude": -71.9704,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Ccorca",
+    "slug": "ccorca",
+    "route_name": "Circuito · Ccorca · Área central",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Área central",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Área central",
+        "latitude": -13.5865,
+        "longitude": -72.061,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Área central",
+        "latitude": -13.5865,
+        "longitude": -72.0592,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Área central",
+        "latitude": -13.5865,
+        "longitude": -72.0574,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Área central",
+        "latitude": -13.5847,
+        "longitude": -72.0574,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Área central",
+        "latitude": -13.5847,
+        "longitude": -72.0592,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Área central",
+        "latitude": -13.5847,
+        "longitude": -72.061,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Área central",
+        "latitude": -13.5829,
+        "longitude": -72.061,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Área central",
+        "latitude": -13.5829,
+        "longitude": -72.0592,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Área central",
+        "latitude": -13.5829,
+        "longitude": -72.0574,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Ccorca",
+    "slug": "ccorca",
+    "route_name": "Circuito · Ccorca · Zona de acceso",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Zona de acceso",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Zona de acceso",
+        "latitude": -13.584,
+        "longitude": -72.058,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Zona de acceso",
+        "latitude": -13.584,
+        "longitude": -72.0562,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Zona de acceso",
+        "latitude": -13.584,
+        "longitude": -72.0544,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Zona de acceso",
+        "latitude": -13.5822,
+        "longitude": -72.0544,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Zona de acceso",
+        "latitude": -13.5822,
+        "longitude": -72.0562,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Zona de acceso",
+        "latitude": -13.5822,
+        "longitude": -72.058,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Zona de acceso",
+        "latitude": -13.5804,
+        "longitude": -72.058,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Zona de acceso",
+        "latitude": -13.5804,
+        "longitude": -72.0562,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Zona de acceso",
+        "latitude": -13.5804,
+        "longitude": -72.0544,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Poroy",
+    "slug": "poroy",
+    "route_name": "Circuito · Poroy · Área central",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Área central",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Área central",
+        "latitude": -13.4962,
+        "longitude": -72.0465,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Área central",
+        "latitude": -13.4962,
+        "longitude": -72.0447,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Área central",
+        "latitude": -13.4962,
+        "longitude": -72.0429,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Área central",
+        "latitude": -13.4944,
+        "longitude": -72.0429,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Área central",
+        "latitude": -13.4944,
+        "longitude": -72.0447,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Área central",
+        "latitude": -13.4944,
+        "longitude": -72.0465,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Área central",
+        "latitude": -13.4926,
+        "longitude": -72.0465,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Área central",
+        "latitude": -13.4926,
+        "longitude": -72.0447,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Área central",
+        "latitude": -13.4926,
+        "longitude": -72.0429,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Poroy",
+    "slug": "poroy",
+    "route_name": "Circuito · Poroy · Zona de acceso",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Zona de acceso",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Zona de acceso",
+        "latitude": -13.4937,
+        "longitude": -72.0435,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Zona de acceso",
+        "latitude": -13.4937,
+        "longitude": -72.0417,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Zona de acceso",
+        "latitude": -13.4937,
+        "longitude": -72.0399,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Zona de acceso",
+        "latitude": -13.4919,
+        "longitude": -72.0399,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Zona de acceso",
+        "latitude": -13.4919,
+        "longitude": -72.0417,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Zona de acceso",
+        "latitude": -13.4919,
+        "longitude": -72.0435,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Zona de acceso",
+        "latitude": -13.4901,
+        "longitude": -72.0435,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Zona de acceso",
+        "latitude": -13.4901,
+        "longitude": -72.0417,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Zona de acceso",
+        "latitude": -13.4901,
+        "longitude": -72.0399,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Jerónimo",
+    "slug": "san-jeronimo",
+    "route_name": "Circuito · San Jerónimo · Noroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noroeste",
+        "latitude": -13.554,
+        "longitude": -71.8938,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noroeste",
+        "latitude": -13.554,
+        "longitude": -71.8911,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noroeste",
+        "latitude": -13.554,
+        "longitude": -71.8884,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noroeste",
+        "latitude": -13.5513,
+        "longitude": -71.8884,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noroeste",
+        "latitude": -13.5513,
+        "longitude": -71.8911,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noroeste",
+        "latitude": -13.5513,
+        "longitude": -71.8938,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noroeste",
+        "latitude": -13.5486,
+        "longitude": -71.8938,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noroeste",
+        "latitude": -13.5486,
+        "longitude": -71.8911,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noroeste",
+        "latitude": -13.5486,
+        "longitude": -71.8884,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Jerónimo",
+    "slug": "san-jeronimo",
+    "route_name": "Circuito · San Jerónimo · Noreste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noreste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noreste",
+        "latitude": -13.554,
+        "longitude": -71.8838,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noreste",
+        "latitude": -13.554,
+        "longitude": -71.8811,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noreste",
+        "latitude": -13.554,
+        "longitude": -71.8784,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noreste",
+        "latitude": -13.5513,
+        "longitude": -71.8784,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noreste",
+        "latitude": -13.5513,
+        "longitude": -71.8811,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noreste",
+        "latitude": -13.5513,
+        "longitude": -71.8838,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noreste",
+        "latitude": -13.5486,
+        "longitude": -71.8838,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noreste",
+        "latitude": -13.5486,
+        "longitude": -71.8811,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noreste",
+        "latitude": -13.5486,
+        "longitude": -71.8784,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Jerónimo",
+    "slug": "san-jeronimo",
+    "route_name": "Circuito · San Jerónimo · Suroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Suroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Suroeste",
+        "latitude": -13.546,
+        "longitude": -71.8938,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Suroeste",
+        "latitude": -13.546,
+        "longitude": -71.8911,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Suroeste",
+        "latitude": -13.546,
+        "longitude": -71.8884,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Suroeste",
+        "latitude": -13.5433,
+        "longitude": -71.8884,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Suroeste",
+        "latitude": -13.5433,
+        "longitude": -71.8911,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Suroeste",
+        "latitude": -13.5433,
+        "longitude": -71.8938,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Suroeste",
+        "latitude": -13.5406,
+        "longitude": -71.8938,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Suroeste",
+        "latitude": -13.5406,
+        "longitude": -71.8911,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Suroeste",
+        "latitude": -13.5406,
+        "longitude": -71.8884,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Jerónimo",
+    "slug": "san-jeronimo",
+    "route_name": "Circuito · San Jerónimo · Sureste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Sureste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Sureste",
+        "latitude": -13.546,
+        "longitude": -71.8838,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Sureste",
+        "latitude": -13.546,
+        "longitude": -71.8811,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Sureste",
+        "latitude": -13.546,
+        "longitude": -71.8784,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Sureste",
+        "latitude": -13.5433,
+        "longitude": -71.8784,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Sureste",
+        "latitude": -13.5433,
+        "longitude": -71.8811,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Sureste",
+        "latitude": -13.5433,
+        "longitude": -71.8838,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Sureste",
+        "latitude": -13.5406,
+        "longitude": -71.8838,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Sureste",
+        "latitude": -13.5406,
+        "longitude": -71.8811,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Sureste",
+        "latitude": -13.5406,
+        "longitude": -71.8784,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Sebastián",
+    "slug": "san-sebastian",
+    "route_name": "Circuito · San Sebastián · Noroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noroeste",
+        "latitude": -13.5372,
+        "longitude": -71.9439,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noroeste",
+        "latitude": -13.5372,
+        "longitude": -71.9412,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noroeste",
+        "latitude": -13.5372,
+        "longitude": -71.9385,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noroeste",
+        "latitude": -13.5345,
+        "longitude": -71.9385,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noroeste",
+        "latitude": -13.5345,
+        "longitude": -71.9412,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noroeste",
+        "latitude": -13.5345,
+        "longitude": -71.9439,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noroeste",
+        "latitude": -13.5318,
+        "longitude": -71.9439,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noroeste",
+        "latitude": -13.5318,
+        "longitude": -71.9412,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noroeste",
+        "latitude": -13.5318,
+        "longitude": -71.9385,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Sebastián",
+    "slug": "san-sebastian",
+    "route_name": "Circuito · San Sebastián · Noreste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noreste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noreste",
+        "latitude": -13.5372,
+        "longitude": -71.9339,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noreste",
+        "latitude": -13.5372,
+        "longitude": -71.9312,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noreste",
+        "latitude": -13.5372,
+        "longitude": -71.9285,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noreste",
+        "latitude": -13.5345,
+        "longitude": -71.9285,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noreste",
+        "latitude": -13.5345,
+        "longitude": -71.9312,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noreste",
+        "latitude": -13.5345,
+        "longitude": -71.9339,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noreste",
+        "latitude": -13.5318,
+        "longitude": -71.9339,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noreste",
+        "latitude": -13.5318,
+        "longitude": -71.9312,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noreste",
+        "latitude": -13.5318,
+        "longitude": -71.9285,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Sebastián",
+    "slug": "san-sebastian",
+    "route_name": "Circuito · San Sebastián · Suroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Suroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Suroeste",
+        "latitude": -13.5292,
+        "longitude": -71.9439,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Suroeste",
+        "latitude": -13.5292,
+        "longitude": -71.9412,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Suroeste",
+        "latitude": -13.5292,
+        "longitude": -71.9385,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Suroeste",
+        "latitude": -13.5265,
+        "longitude": -71.9385,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Suroeste",
+        "latitude": -13.5265,
+        "longitude": -71.9412,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Suroeste",
+        "latitude": -13.5265,
+        "longitude": -71.9439,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Suroeste",
+        "latitude": -13.5238,
+        "longitude": -71.9439,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Suroeste",
+        "latitude": -13.5238,
+        "longitude": -71.9412,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Suroeste",
+        "latitude": -13.5238,
+        "longitude": -71.9385,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "San Sebastián",
+    "slug": "san-sebastian",
+    "route_name": "Circuito · San Sebastián · Sureste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Sureste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Sureste",
+        "latitude": -13.5292,
+        "longitude": -71.9339,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Sureste",
+        "latitude": -13.5292,
+        "longitude": -71.9312,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Sureste",
+        "latitude": -13.5292,
+        "longitude": -71.9285,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Sureste",
+        "latitude": -13.5265,
+        "longitude": -71.9285,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Sureste",
+        "latitude": -13.5265,
+        "longitude": -71.9312,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Sureste",
+        "latitude": -13.5265,
+        "longitude": -71.9339,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Sureste",
+        "latitude": -13.5238,
+        "longitude": -71.9339,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Sureste",
+        "latitude": -13.5238,
+        "longitude": -71.9312,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Sureste",
+        "latitude": -13.5238,
+        "longitude": -71.9285,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Santiago",
+    "slug": "santiago",
+    "route_name": "Circuito · Santiago · Noroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noroeste",
+        "latitude": -13.5407,
+        "longitude": -71.9951,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noroeste",
+        "latitude": -13.5407,
+        "longitude": -71.9924,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noroeste",
+        "latitude": -13.5407,
+        "longitude": -71.9897,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noroeste",
+        "latitude": -13.538,
+        "longitude": -71.9897,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noroeste",
+        "latitude": -13.538,
+        "longitude": -71.9924,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noroeste",
+        "latitude": -13.538,
+        "longitude": -71.9951,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noroeste",
+        "latitude": -13.5353,
+        "longitude": -71.9951,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noroeste",
+        "latitude": -13.5353,
+        "longitude": -71.9924,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noroeste",
+        "latitude": -13.5353,
+        "longitude": -71.9897,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Santiago",
+    "slug": "santiago",
+    "route_name": "Circuito · Santiago · Noreste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noreste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noreste",
+        "latitude": -13.5407,
+        "longitude": -71.9851,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noreste",
+        "latitude": -13.5407,
+        "longitude": -71.9824,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noreste",
+        "latitude": -13.5407,
+        "longitude": -71.9797,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noreste",
+        "latitude": -13.538,
+        "longitude": -71.9797,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noreste",
+        "latitude": -13.538,
+        "longitude": -71.9824,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noreste",
+        "latitude": -13.538,
+        "longitude": -71.9851,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noreste",
+        "latitude": -13.5353,
+        "longitude": -71.9851,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noreste",
+        "latitude": -13.5353,
+        "longitude": -71.9824,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noreste",
+        "latitude": -13.5353,
+        "longitude": -71.9797,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Santiago",
+    "slug": "santiago",
+    "route_name": "Circuito · Santiago · Suroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Suroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Suroeste",
+        "latitude": -13.5327,
+        "longitude": -71.9951,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Suroeste",
+        "latitude": -13.5327,
+        "longitude": -71.9924,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Suroeste",
+        "latitude": -13.5327,
+        "longitude": -71.9897,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Suroeste",
+        "latitude": -13.53,
+        "longitude": -71.9897,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Suroeste",
+        "latitude": -13.53,
+        "longitude": -71.9924,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Suroeste",
+        "latitude": -13.53,
+        "longitude": -71.9951,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Suroeste",
+        "latitude": -13.5273,
+        "longitude": -71.9951,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Suroeste",
+        "latitude": -13.5273,
+        "longitude": -71.9924,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Suroeste",
+        "latitude": -13.5273,
+        "longitude": -71.9897,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Santiago",
+    "slug": "santiago",
+    "route_name": "Circuito · Santiago · Sureste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Sureste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Sureste",
+        "latitude": -13.5327,
+        "longitude": -71.9851,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Sureste",
+        "latitude": -13.5327,
+        "longitude": -71.9824,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Sureste",
+        "latitude": -13.5327,
+        "longitude": -71.9797,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Sureste",
+        "latitude": -13.53,
+        "longitude": -71.9797,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Sureste",
+        "latitude": -13.53,
+        "longitude": -71.9824,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Sureste",
+        "latitude": -13.53,
+        "longitude": -71.9851,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Sureste",
+        "latitude": -13.5273,
+        "longitude": -71.9851,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Sureste",
+        "latitude": -13.5273,
+        "longitude": -71.9824,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Sureste",
+        "latitude": -13.5273,
+        "longitude": -71.9797,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Saylla",
+    "slug": "saylla",
+    "route_name": "Circuito · Saylla · Área central",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Área central",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Área central",
+        "latitude": -13.5718,
+        "longitude": -71.8296,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Área central",
+        "latitude": -13.5718,
+        "longitude": -71.8278,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Área central",
+        "latitude": -13.5718,
+        "longitude": -71.826,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Área central",
+        "latitude": -13.57,
+        "longitude": -71.826,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Área central",
+        "latitude": -13.57,
+        "longitude": -71.8278,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Área central",
+        "latitude": -13.57,
+        "longitude": -71.8296,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Área central",
+        "latitude": -13.5682,
+        "longitude": -71.8296,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Área central",
+        "latitude": -13.5682,
+        "longitude": -71.8278,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Área central",
+        "latitude": -13.5682,
+        "longitude": -71.826,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Saylla",
+    "slug": "saylla",
+    "route_name": "Circuito · Saylla · Zona de acceso",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Zona de acceso",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Zona de acceso",
+        "latitude": -13.5693,
+        "longitude": -71.8266,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Zona de acceso",
+        "latitude": -13.5693,
+        "longitude": -71.8248,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Zona de acceso",
+        "latitude": -13.5693,
+        "longitude": -71.823,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Zona de acceso",
+        "latitude": -13.5675,
+        "longitude": -71.823,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Zona de acceso",
+        "latitude": -13.5675,
+        "longitude": -71.8248,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Zona de acceso",
+        "latitude": -13.5675,
+        "longitude": -71.8266,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Zona de acceso",
+        "latitude": -13.5657,
+        "longitude": -71.8266,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Zona de acceso",
+        "latitude": -13.5657,
+        "longitude": -71.8248,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Zona de acceso",
+        "latitude": -13.5657,
+        "longitude": -71.823,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Wanchaq",
+    "slug": "wanchaq",
+    "route_name": "Circuito · Wanchaq · Noroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noroeste",
+        "latitude": -13.5281,
+        "longitude": -71.9744,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noroeste",
+        "latitude": -13.5281,
+        "longitude": -71.9717,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noroeste",
+        "latitude": -13.5281,
+        "longitude": -71.969,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noroeste",
+        "latitude": -13.5254,
+        "longitude": -71.969,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noroeste",
+        "latitude": -13.5254,
+        "longitude": -71.9717,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noroeste",
+        "latitude": -13.5254,
+        "longitude": -71.9744,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noroeste",
+        "latitude": -13.5227,
+        "longitude": -71.9744,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noroeste",
+        "latitude": -13.5227,
+        "longitude": -71.9717,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noroeste",
+        "latitude": -13.5227,
+        "longitude": -71.969,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Wanchaq",
+    "slug": "wanchaq",
+    "route_name": "Circuito · Wanchaq · Noreste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Noreste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Noreste",
+        "latitude": -13.5281,
+        "longitude": -71.9644,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Noreste",
+        "latitude": -13.5281,
+        "longitude": -71.9617,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Noreste",
+        "latitude": -13.5281,
+        "longitude": -71.959,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Noreste",
+        "latitude": -13.5254,
+        "longitude": -71.959,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Noreste",
+        "latitude": -13.5254,
+        "longitude": -71.9617,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Noreste",
+        "latitude": -13.5254,
+        "longitude": -71.9644,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Noreste",
+        "latitude": -13.5227,
+        "longitude": -71.9644,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Noreste",
+        "latitude": -13.5227,
+        "longitude": -71.9617,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Noreste",
+        "latitude": -13.5227,
+        "longitude": -71.959,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Wanchaq",
+    "slug": "wanchaq",
+    "route_name": "Circuito · Wanchaq · Suroeste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Suroeste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Suroeste",
+        "latitude": -13.5201,
+        "longitude": -71.9744,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Suroeste",
+        "latitude": -13.5201,
+        "longitude": -71.9717,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Suroeste",
+        "latitude": -13.5201,
+        "longitude": -71.969,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Suroeste",
+        "latitude": -13.5174,
+        "longitude": -71.969,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Suroeste",
+        "latitude": -13.5174,
+        "longitude": -71.9717,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Suroeste",
+        "latitude": -13.5174,
+        "longitude": -71.9744,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Suroeste",
+        "latitude": -13.5147,
+        "longitude": -71.9744,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Suroeste",
+        "latitude": -13.5147,
+        "longitude": -71.9717,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Suroeste",
+        "latitude": -13.5147,
+        "longitude": -71.969,
+        "position_order": 9
+      }
+    ]
+  },
+  {
+    "district": "Wanchaq",
+    "slug": "wanchaq",
+    "route_name": "Circuito · Wanchaq · Sureste",
+    "days_label": "Lunes y miércoles | Martes, jueves, viernes, sábado y domingo",
+    "hours_label": "05:00–06:00 | 21:00",
+    "sector": "Sureste",
+    "points": [
+      {
+        "name": "Referencia vial 01 · Sureste",
+        "latitude": -13.5201,
+        "longitude": -71.9644,
+        "position_order": 1
+      },
+      {
+        "name": "Referencia vial 02 · Sureste",
+        "latitude": -13.5201,
+        "longitude": -71.9617,
+        "position_order": 2
+      },
+      {
+        "name": "Referencia vial 03 · Sureste",
+        "latitude": -13.5201,
+        "longitude": -71.959,
+        "position_order": 3
+      },
+      {
+        "name": "Referencia vial 04 · Sureste",
+        "latitude": -13.5174,
+        "longitude": -71.959,
+        "position_order": 4
+      },
+      {
+        "name": "Referencia vial 05 · Sureste",
+        "latitude": -13.5174,
+        "longitude": -71.9617,
+        "position_order": 5
+      },
+      {
+        "name": "Referencia vial 06 · Sureste",
+        "latitude": -13.5174,
+        "longitude": -71.9644,
+        "position_order": 6
+      },
+      {
+        "name": "Referencia vial 07 · Sureste",
+        "latitude": -13.5147,
+        "longitude": -71.9644,
+        "position_order": 7
+      },
+      {
+        "name": "Referencia vial 08 · Sureste",
+        "latitude": -13.5147,
+        "longitude": -71.9617,
+        "position_order": 8
+      },
+      {
+        "name": "Referencia vial 09 · Sureste",
+        "latitude": -13.5147,
+        "longitude": -71.959,
+        "position_order": 9
+      }
+    ]
+  }
+]
